@@ -1,0 +1,42 @@
+name: Windows installer smoke test (R210)
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/windows-installer-check.yml'
+permissions:
+  contents: read
+jobs:
+  install:
+    runs-on: windows-2025
+    timeout-minutes: 8
+    steps:
+      - name: Verify signed installer and test unattended install
+        shell: pwsh
+        run: |
+          $ErrorActionPreference = 'Stop'
+          $url = 'https://downloads.northernedgerobotics.ca/R210/ZENTREKS_Setup.exe'
+          $expected = '29211b586c39ea9586fe708c46e30693f0673f88ea55e72cd015fba3e81d392f'
+          $setup = Join-Path $env:RUNNER_TEMP 'ZENTREKS_Setup.exe'
+          Invoke-WebRequest -Uri $url -Headers @{'x-ne-tracking-test'='1'} -OutFile $setup
+          if ((Get-Item $setup).Length -ne 52821016) { throw 'Installer size mismatch' }
+          $actual = (Get-FileHash $setup -Algorithm SHA256).Hash.ToLowerInvariant()
+          if ($actual -ne $expected) { throw 'Installer SHA-256 mismatch' }
+          $signature = Get-AuthenticodeSignature $setup
+          if ($signature.Status -ne 'Valid') { throw "Signature not valid: $($signature.Status)" }
+          Write-Host "Verified SHA-256: $actual"
+          Write-Host "Signature: $($signature.Status); signer: $($signature.SignerCertificate.Subject)"
+          $paths = @('HKLM:\SOFTWARE\Microsoft\Windows\CurrentVersion\Uninstall\*','HKLM:\SOFTWARE\WOW6432Node\Microsoft\Windows\CurrentVersion\Uninstall\*','HKCU:\SOFTWARE\Microsoft\Windows\CurrentVersion\Uninstall\*')
+          function Find-Zentreks { @(Get-ItemProperty -Path $paths -ErrorAction SilentlyContinue | Where-Object { $_.DisplayName -match 'ZENTREKS' }) }
+          if ((Find-Zentreks).Count -ne 0) { throw 'Not a clean VM: ZENTREKS is already registered' }
+          $principal = [Security.Principal.WindowsPrincipal]::new([Security.Principal.WindowsIdentity]::GetCurrent())
+          if (-not $principal.IsInRole([Security.Principal.WindowsBuiltInRole]::Administrator)) { throw 'Runner is not elevated' }
+          $process = Start-Process -FilePath $setup -ArgumentList '/S' -PassThru
+          if (-not $process.WaitForExit(240000)) { Stop-Process -Id $process.Id -Force; throw 'Silent installer timed out' }
+          if ($process.ExitCode -ne 0) { throw "Silent installer exit $($process.ExitCode)" }
+          $installed = @(Find-Zentreks)
+          if ($installed.Count -eq 0) { throw 'Installer returned success but no ZENTREKS Apps and Features entry found' }
+          $installed | Select-Object DisplayName, DisplayVersion, Publisher, InstallLocation, PSChildName | Format-List
+          Write-Host 'Silent installation and registration passed on disposable Windows Server 2025 runner.'
+          Write-Host 'No application launch, licence activation, customer purchase or trial creation was performed.'
