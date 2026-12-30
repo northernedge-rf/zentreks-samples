@@ -1,0 +1,99 @@
+name: R210 alternate Windows validation
+on:
+  push:
+    branches: [qa/r210-winget-alternate]
+permissions:
+  contents: read
+jobs:
+  smoke-test:
+    runs-on: windows-2022
+    timeout-minutes: 15
+    steps:
+      - name: Verify and silently install pinned release
+        shell: pwsh
+        run: |
+          $ErrorActionPreference = 'Stop'
+          $url = 'https://downloads.northernedgerobotics.ca/R210/ZENTREKS_Setup.exe'
+          $setup = Join-Path $env:RUNNER_TEMP 'ZENTREKS_Setup.exe'
+          Invoke-WebRequest -Uri $url -Headers @{'x-ne-tracking-test'='1'} -OutFile $setup
+          if ((Get-Item $setup).Length -ne 52821016) { throw 'Installer size mismatch' }
+          $actual = (Get-FileHash $setup -Algorithm SHA256).Hash
+          Write-Host "SHA-256: $actual"
+          if ($actual -ne '29211B586C39EA9586FE708C46E30693F0673F88EA55E72CD015FBA3E81D392F') { throw 'Installer SHA-256 mismatch' }
+          $signature = Get-AuthenticodeSignature $setup
+          Write-Host "Signature: $($signature.Status); signer: $($signature.SignerCertificate.Subject)"
+          if ($signature.Status -ne 'Valid') { throw 'Signature not valid' }
+          $paths = @('HKLM:\SOFTWARE\Microsoft\Windows\CurrentVersion\Uninstall\*','HKLM:\SOFTWARE\WOW6432Node\Microsoft\Windows\CurrentVersion\Uninstall\*','HKCU:\SOFTWARE\Microsoft\Windows\CurrentVersion\Uninstall\*')
+          function Find-Zentreks { @(Get-ItemProperty -Path $paths -ErrorAction SilentlyContinue | Where-Object { $_.DisplayName -match 'ZENTREKS' }) }
+          if ((Find-Zentreks).Count -ne 0) { throw 'Not a clean VM' }
+          $principal = [Security.Principal.WindowsPrincipal]::new([Security.Principal.WindowsIdentity]::GetCurrent())
+          if (-not $principal.IsInRole([Security.Principal.WindowsBuiltInRole]::Administrator)) { throw 'Runner not elevated' }
+          $p = Start-Process -FilePath $setup -ArgumentList '/S' -PassThru
+          if (-not $p.WaitForExit(240000)) { Stop-Process -Id $p.Id -Force; throw 'Silent installer timed out' }
+          Write-Host "Silent installer exit: $($p.ExitCode)"
+          if ($p.ExitCode -ne 0) { throw 'Silent installer failed' }
+          $installed = @(Find-Zentreks)
+          if ($installed.Count -eq 0) { throw 'No ZENTREKS Apps and Features entry' }
+          $installed | Select-Object DisplayName, DisplayVersion, Publisher, InstallLocation, PSChildName, UninstallString | Format-List
+  manifest-validation:
+    runs-on: windows-latest
+    timeout-minutes: 15
+    steps:
+      - name: Validate candidate manifests using WinGet CLI
+        shell: pwsh
+        run: |
+          $ErrorActionPreference = 'Stop'
+          $dir = Join-Path $env:RUNNER_TEMP 'zentreks-manifests'
+          New-Item -ItemType Directory -Path $dir | Out-Null
+          Set-Location $dir
+          @'
+          PackageIdentifier: NorthernEdge.Zentreks
+          PackageVersion: 7.0.0.0
+          InstallerType: nullsoft
+          ElevationRequirement: elevationRequired
+          Installers:
+            - Architecture: x64
+              InstallerUrl: https://downloads.northernedgerobotics.ca/R210/ZENTREKS_Setup.exe
+              InstallerSha256: 29211B586C39EA9586FE708C46E30693F0673F88EA55E72CD015FBA3E81D392F
+          ManifestType: installer
+          ManifestVersion: 1.12.0
+          '@ | Set-Content -Encoding utf8 NorthernEdge.Zentreks.installer.yaml
+          @'
+          PackageIdentifier: NorthernEdge.Zentreks
+          PackageVersion: 7.0.0.0
+          PackageLocale: en-US
+          Publisher: NORTHERN EDGE ROBOTICS & FABRICATION
+          PublisherUrl: https://northernedgerobotics.ca/
+          PublisherSupportUrl: https://northernedgerobotics.ca/contact.html
+          PackageName: ZENTREKS
+          PackageUrl: https://northernedgerobotics.ca/zentreks
+          License: Proprietary
+          Copyright: Copyright Northern Edge Robotics & Fabrication
+          ShortDescription: Local-first multidisciplinary CAD and engineering desktop software for Windows x64.
+          Description: ZENTREKS is a multidisciplinary CAD and engineering desktop application powered by NEGK. The full installer includes Core Update 1.2 and offers a 30-day Core trial inside the application. Internet access is required for trial activation and revalidation. Paid Core licences are perpetual for one named user.
+          Moniker: zentreks
+          Tags:
+            - cad
+            - engineering
+            - geometry
+            - manufacturing
+            - modeling
+            - simulation
+          ReleaseNotesUrl: https://northernedgerobotics.ca/zentreks-updates.html
+          ManifestType: defaultLocale
+          ManifestVersion: 1.12.0
+          '@ | Set-Content -Encoding utf8 NorthernEdge.Zentreks.locale.en-US.yaml
+          @'
+          PackageIdentifier: NorthernEdge.Zentreks
+          PackageVersion: 7.0.0.0
+          DefaultLocale: en-US
+          ManifestType: version
+          ManifestVersion: 1.12.0
+          '@ | Set-Content -Encoding utf8 NorthernEdge.Zentreks.yaml
+          if (-not (Get-Command winget -ErrorAction SilentlyContinue)) {
+            Add-AppxPackage -RegisterByFamilyName -MainPackage Microsoft.DesktopAppInstaller_8wekyb3d8bbwe
+          }
+          winget --version
+          if ($LASTEXITCODE -ne 0) { throw 'WinGet CLI unavailable' }
+          winget validate --manifest .
+          if ($LASTEXITCODE -ne 0) { throw "WinGet validation exit $LASTEXITCODE" }
