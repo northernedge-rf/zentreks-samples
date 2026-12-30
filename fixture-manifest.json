@@ -1,0 +1,63 @@
+{
+  "generator": "CadQuery 2.7.0",
+  "scope": "Synthetic benchmark inputs; STEP export and reimport independently checked using CadQuery/Open CASCADE. No Zentreks result is claimed.",
+  "fixtures": [
+    {
+      "file": "thin-wall-sleeve.step",
+      "description": "60 mm OD, 59.6 mm ID, 40 mm long; 0.2 mm nominal radial wall",
+      "sha256": "c0e4f2e7452748529b999c6ecf5f67e52d5c1945e797b8affe9e00f3a2281a3f",
+      "bytes": 9590,
+      "units": "mm",
+      "solids": 1,
+      "reference_volume_mm3": 1502.9379254773885,
+      "reference_surface_area_mm2": 15104.52615104843,
+      "reference_bbox_mm": [
+        60.0,
+        60.0,
+        40.0
+      ],
+      "reference_valid": true,
+      "reference_engine": "CadQuery / Open CASCADE",
+      "zentreks_import_result": "not yet tested",
+      "negk_solve_time_ms": null
+    },
+    {
+      "file": "tangent-fillet-block.step",
+      "description": "60 x 40 x 12 mm body, R5 vertical edge fillets",
+      "sha256": "d614f23791a4cd92988df1b97814e83a14e0fa3d12487e07e68ce342be38b638",
+      "bytes": 31805,
+      "units": "mm",
+      "solids": 1,
+      "reference_volume_mm3": 28542.477796077103,
+      "reference_surface_area_mm2": 7054.07075111029,
+      "reference_bbox_mm": [
+        60.0,
+        40.0,
+        12.0
+      ],
+      "reference_valid": true,
+      "reference_engine": "CadQuery / Open CASCADE",
+      "zentreks_import_result": "not yet tested",
+      "negk_solve_time_ms": null
+    },
+    {
+      "file": "boolean-perforated-plate.step",
+      "description": "100 x 70 x 12 mm plate; 20 through holes, intersecting central slot and bore",
+      "sha256": "c82d9ac7c7070c864b1df864a6035317a866e876796af7a5d7729ac158e6105d",
+      "bytes": 171126,
+      "units": "mm",
+      "solids": 1,
+      "reference_volume_mm3": 69511.63087896106,
+      "reference_surface_area_mm2": 20997.01249373523,
+      "reference_bbox_mm": [
+        100.0,
+        70.0,
+        12.0
+      ],
+      "reference_valid": true,
+      "reference_engine": "CadQuery / Open CASCADE",
+      "zentreks_import_result": "not yet tested",
+      "negk_solve_time_ms": null
+    }
+  ]
+}

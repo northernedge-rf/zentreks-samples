@@ -1,0 +1,585 @@
+{
+  "python": "3.14.7",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "numpy": "2.5.5",
+  "scipy": "1.18.1",
+  "trimesh": "4.7.4",
+  "warmups": 4,
+  "runs": 20,
+  "cases": [
+    {
+      "triangles": 12,
+      "vertices": 8,
+      "input_sha256": "9e05beb5a383bb5a2ff9e994281bb7710527582f440fbf39faa939a8a16aa380",
+      "order": [
+        [
+          "Trimesh",
+          "ZENTREKS"
+        ],
+        [
+          "ZENTREKS",
+          "Trimesh"
+        ],
+        [
+          "Trimesh",
+          "ZENTREKS"
+        ],
+        [
+          "ZENTREKS",
+          "Trimesh"
+        ],
+        [
+          "Trimesh",
+          "ZENTREKS"
+        ],
+        [
+          "ZENTREKS",
+          "Trimesh"
+        ],
+        [
+          "Trimesh",
+          "ZENTREKS"
+        ],
+        [
+          "ZENTREKS",
+          "Trimesh"
+        ],
+        [
+          "Trimesh",
+          "ZENTREKS"
+        ],
+        [
+          "ZENTREKS",
+          "Trimesh"
+        ],
+        [
+          "Trimesh",
+          "ZENTREKS"
+        ],
+        [
+          "ZENTREKS",
+          "Trimesh"
+        ],
+        [
+          "Trimesh",
+          "ZENTREKS"
+        ],
+        [
+          "ZENTREKS",
+          "Trimesh"
+        ],
+        [
+          "Trimesh",
+          "ZENTREKS"
+        ],
+        [
+          "ZENTREKS",
+          "Trimesh"
+        ],
+        [
+          "Trimesh",
+          "ZENTREKS"
+        ],
+        [
+          "ZENTREKS",
+          "Trimesh"
+        ],
+        [
+          "Trimesh",
+          "ZENTREKS"
+        ],
+        [
+          "ZENTREKS",
+          "Trimesh"
+        ]
+      ],
+      "results": {
+        "Trimesh": {
+          "ms": [
+            0.8583,
+            0.8393,
+            0.6581,
+            0.7217,
+            0.6949,
+            0.6369,
+            0.6283,
+            0.657,
+            0.6199,
+            0.6371,
+            0.6345,
+            0.6262,
+            0.6376,
+            0.7606,
+            0.7219,
+            0.7,
+            0.6435,
+            0.6846,
+            0.6183,
+            0.6399
+          ],
+          "median_ms": 0.65025,
+          "p95_ms": 0.8393
+        },
+        "ZENTREKS": {
+          "ms": [
+            0.2887,
+            0.3117,
+            0.2836,
+            0.2852,
+            0.2989,
+            0.2776,
+            0.2862,
+            0.266,
+            0.2743,
+            0.267,
+            0.2732,
+            0.2649,
+            0.2741,
+            0.5123,
+            0.28,
+            0.2652,
+            0.2784,
+            0.2664,
+            0.2741,
+            0.2671
+          ],
+          "median_ms": 0.27595000000000003,
+          "p95_ms": 0.3117
+        }
+      }
+    },
+    {
+      "triangles": 192,
+      "vertices": 98,
+      "input_sha256": "3293fa0be2fa994dd0ebbc19a4d30ff1c0e774edbc413ef4217ae6d7e40a829d",
+      "order": [
+        [
+          "Trimesh",
+          "ZENTREKS"
+        ],
+        [
+          "ZENTREKS",
+          "Trimesh"
+        ],
+        [
+          "Trimesh",
+          "ZENTREKS"
+        ],
+        [
+          "ZENTREKS",
+          "Trimesh"
+        ],
+        [
+          "Trimesh",
+          "ZENTREKS"
+        ],
+        [
+          "ZENTREKS",
+          "Trimesh"
+        ],
+        [
+          "Trimesh",
+          "ZENTREKS"
+        ],
+        [
+          "ZENTREKS",
+          "Trimesh"
+        ],
+        [
+          "Trimesh",
+          "ZENTREKS"
+        ],
+        [
+          "ZENTREKS",
+          "Trimesh"
+        ],
+        [
+          "Trimesh",
+          "ZENTREKS"
+        ],
+        [
+          "ZENTREKS",
+          "Trimesh"
+        ],
+        [
+          "Trimesh",
+          "ZENTREKS"
+        ],
+        [
+          "ZENTREKS",
+          "Trimesh"
+        ],
+        [
+          "Trimesh",
+          "ZENTREKS"
+        ],
+        [
+          "ZENTREKS",
+          "Trimesh"
+        ],
+        [
+          "Trimesh",
+          "ZENTREKS"
+        ],
+        [
+          "ZENTREKS",
+          "Trimesh"
+        ],
+        [
+          "Trimesh",
+          "ZENTREKS"
+        ],
+        [
+          "ZENTREKS",
+          "Trimesh"
+        ]
+      ],
+      "results": {
+        "Trimesh": {
+          "ms": [
+            0.8755,
+            1.0246,
+            0.8676,
+            0.8826,
+            0.8512,
+            1.0655,
+            0.9309,
+            0.9463,
+            0.9574,
+            0.9975,
+            0.8763,
+            1.2437,
+            0.8944,
+            0.9449,
+            0.9127,
+            1.0456,
+            0.8952,
+            0.9182,
+            0.8617,
+            0.9992
+          ],
+          "median_ms": 0.92455,
+          "p95_ms": 1.0655
+        },
+        "ZENTREKS": {
+          "ms": [
+            3.5724,
+            4.3287,
+            3.3919,
+            3.3573,
+            3.7245,
+            3.4459,
+            3.3776,
+            3.3505,
+            3.774,
+            3.3767,
+            3.3471,
+            3.4424,
+            3.4493,
+            3.35,
+            3.5139,
+            3.5774,
+            3.4342,
+            3.3447,
+            3.6436,
+            3.503
+          ],
+          "median_ms": 3.44415,
+          "p95_ms": 3.774
+        }
+      }
+    },
+    {
+      "triangles": 1728,
+      "vertices": 866,
+      "input_sha256": "aad1253845125d0427de1d35654312e9ee95b4a6dbf0b03031c2d10fff6336b7",
+      "order": [
+        [
+          "Trimesh",
+          "ZENTREKS"
+        ],
+        [
+          "ZENTREKS",
+          "Trimesh"
+        ],
+        [
+          "Trimesh",
+          "ZENTREKS"
+        ],
+        [
+          "ZENTREKS",
+          "Trimesh"
+        ],
+        [
+          "Trimesh",
+          "ZENTREKS"
+        ],
+        [
+          "ZENTREKS",
+          "Trimesh"
+        ],
+        [
+          "Trimesh",
+          "ZENTREKS"
+        ],
+        [
+          "ZENTREKS",
+          "Trimesh"
+        ],
+        [
+          "Trimesh",
+          "ZENTREKS"
+        ],
+        [
+          "ZENTREKS",
+          "Trimesh"
+        ],
+        [
+          "Trimesh",
+          "ZENTREKS"
+        ],
+        [
+          "ZENTREKS",
+          "Trimesh"
+        ],
+        [
+          "Trimesh",
+          "ZENTREKS"
+        ],
+        [
+          "ZENTREKS",
+          "Trimesh"
+        ],
+        [
+          "Trimesh",
+          "ZENTREKS"
+        ],
+        [
+          "ZENTREKS",
+          "Trimesh"
+        ],
+        [
+          "Trimesh",
+          "ZENTREKS"
+        ],
+        [
+          "ZENTREKS",
+          "Trimesh"
+        ],
+        [
+          "Trimesh",
+          "ZENTREKS"
+        ],
+        [
+          "ZENTREKS",
+          "Trimesh"
+        ]
+      ],
+      "results": {
+        "Trimesh": {
+          "ms": [
+            2.8844,
+            2.8582,
+            2.7925,
+            3.0703,
+            2.905,
+            2.84,
+            2.7639,
+            2.8183,
+            2.7195,
+            2.83,
+            2.7262,
+            2.7664,
+            3.2735,
+            2.8331,
+            2.7145,
+            2.7591,
+            2.6265,
+            2.9233,
+            2.8174,
+            2.7532
+          ],
+          "median_ms": 2.81785,
+          "p95_ms": 3.0703
+        },
+        "ZENTREKS": {
+          "ms": [
+            32.8601,
+            32.5471,
+            32.8724,
+            33.6214,
+            52.8226,
+            36.5875,
+            33.6061,
+            38.7007,
+            33.7924,
+            34.0859,
+            34.1987,
+            33.8296,
+            36.1104,
+            34.4337,
+            40.404,
+            35.0477,
+            38.7328,
+            33.1359,
+            33.4701,
+            32.8315
+          ],
+          "median_ms": 33.957750000000004,
+          "p95_ms": 40.404
+        }
+      }
+    },
+    {
+      "triangles": 6912,
+      "vertices": 3458,
+      "input_sha256": "e467e3630fcb4322b44361813676b2b5612df433036bdf78ad64153b955d3881",
+      "order": [
+        [
+          "Trimesh",
+          "ZENTREKS"
+        ],
+        [
+          "ZENTREKS",
+          "Trimesh"
+        ],
+        [
+          "Trimesh",
+          "ZENTREKS"
+        ],
+        [
+          "ZENTREKS",
+          "Trimesh"
+        ],
+        [
+          "Trimesh",
+          "ZENTREKS"
+        ],
+        [
+          "ZENTREKS",
+          "Trimesh"
+        ],
+        [
+          "Trimesh",
+          "ZENTREKS"
+        ],
+        [
+          "ZENTREKS",
+          "Trimesh"
+        ],
+        [
+          "Trimesh",
+          "ZENTREKS"
+        ],
+        [
+          "ZENTREKS",
+          "Trimesh"
+        ],
+        [
+          "Trimesh",
+          "ZENTREKS"
+        ],
+        [
+          "ZENTREKS",
+          "Trimesh"
+        ],
+        [
+          "Trimesh",
+          "ZENTREKS"
+        ],
+        [
+          "ZENTREKS",
+          "Trimesh"
+        ],
+        [
+          "Trimesh",
+          "ZENTREKS"
+        ],
+        [
+          "ZENTREKS",
+          "Trimesh"
+        ],
+        [
+          "Trimesh",
+          "ZENTREKS"
+        ],
+        [
+          "ZENTREKS",
+          "Trimesh"
+        ],
+        [
+          "Trimesh",
+          "ZENTREKS"
+        ],
+        [
+          "ZENTREKS",
+          "Trimesh"
+        ]
+      ],
+      "results": {
+        "Trimesh": {
+          "ms": [
+            9.5269,
+            11.3141,
+            10.949,
+            11.2076,
+            13.0038,
+            13.1595,
+            10.4788,
+            9.7647,
+            11.9287,
+            10.2813,
+            10.7772,
+            14.1301,
+            11.8958,
+            11.7464,
+            10.9996,
+            14.086,
+            10.6504,
+            19.7662,
+            16.1797,
+            12.3564
+          ],
+          "median_ms": 11.530249999999999,
+          "p95_ms": 16.1797
+        },
+        "ZENTREKS": {
+          "ms": [
+            151.5843,
+            165.3512,
+            166.59,
+            202.8636,
+            165.375,
+            163.0692,
+            203.0574,
+            151.3651,
+            142.6542,
+            150.6619,
+            162.1124,
+            138.6958,
+            142.2176,
+            177.7946,
+            160.0703,
+            164.528,
+            174.6008,
+            164.8184,
+            158.6318,
+            151.7637
+          ],
+          "median_ms": 162.5908,
+          "p95_ms": 202.8636
+        }
+      }
+    }
+  ],
+  "hardware": {
+    "gpu": "NVIDIA GeForce GTX 1660 Ti",
+    "driver": "32.0.15.8183",
+    "cpu": "Intel(R) Core(TM) i7-9750H CPU @ 2.60GHz",
+    "ram_bytes": 17047326720
+  },
+  "build": "ZENTREKS development 1539",
+  "date": "2026-12-28",
+  "scope": "CPU end-to-end solid mass properties from identical in-memory lists. Includes input preparation internal to each API and differing topology checks. No file IO, rendering or caching between calls. 3 kg uniform 120 x 80 x 40 mm block. Analytic volume, centroid and centroidal inertia checked outside each timing. Nearest-rank p95.",
+  "harness_sha256": "64001dea3aa27fd0e629df947fb8a79dcfd62ff22be6c85feba8c6f3a6e6441b"
+}

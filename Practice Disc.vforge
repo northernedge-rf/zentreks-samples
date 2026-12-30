@@ -1,0 +1,279 @@
+{
+  "audit": [
+    {
+      "captured_at": "2026-12-26T15:22:35.532290+00:00",
+      "details": {
+        "format_version": 4,
+        "title": "Untitled ZENTREKS Design",
+        "units": "mm"
+      },
+      "event": "document_created",
+      "event_sha256": "6443e24dd79304ef3f8922c545422d5ac631656f1ab0a1868c828a716d4390cd",
+      "index": 0,
+      "previous_sha256": "GENESIS"
+    },
+    {
+      "captured_at": "2026-12-26T15:22:49.203686+00:00",
+      "details": {
+        "body_count": 0,
+        "entity_count": 0,
+        "feature_count": 0,
+        "reason": "add_entity",
+        "sketch_count": 0
+      },
+      "event": "snapshot_captured",
+      "event_sha256": "5a24b73bb93ffa0818f529842651ceb193812fbe0c9fccc5bba47d83b109293b",
+      "index": 1,
+      "previous_sha256": "6443e24dd79304ef3f8922c545422d5ac631656f1ab0a1868c828a716d4390cd"
+    },
+    {
+      "captured_at": "2026-12-26T15:22:49.203735+00:00",
+      "details": {
+        "entity_id": "4357cd86edd74d76b8731c69275a65e5",
+        "kind": "circle",
+        "source": "direct_tool"
+      },
+      "event": "entity_added",
+      "event_sha256": "0d88cbb7d6f6e8ad8e99c4b1365367eaf272b4b79ee62cee2eab10a0d14c267f",
+      "index": 2,
+      "previous_sha256": "5a24b73bb93ffa0818f529842651ceb193812fbe0c9fccc5bba47d83b109293b"
+    },
+    {
+      "captured_at": "2026-12-26T15:23:09.631572+00:00",
+      "details": {
+        "body_count": 0,
+        "entity_count": 1,
+        "feature_count": 0,
+        "reason": "sketch_radius",
+        "sketch_count": 0
+      },
+      "event": "snapshot_captured",
+      "event_sha256": "74a0e755eb9c0cd6110996f10917d9ba3745623a76c23578af703dea48830d86",
+      "index": 3,
+      "previous_sha256": "0d88cbb7d6f6e8ad8e99c4b1365367eaf272b4b79ee62cee2eab10a0d14c267f"
+    },
+    {
+      "captured_at": "2026-12-26T15:23:09.631664+00:00",
+      "details": {
+        "entity_id": "4357cd86edd74d76b8731c69275a65e5",
+        "radius_mm": 20.0,
+        "sketch_id": "fe55595db2a54995b50b151217244d93"
+      },
+      "event": "sketch_radius",
+      "event_sha256": "63e48b1346ea1ae78638c4ec33b77d41b24d719d3ad93f6fba0bc31881902893",
+      "index": 4,
+      "previous_sha256": "74a0e755eb9c0cd6110996f10917d9ba3745623a76c23578af703dea48830d86"
+    },
+    {
+      "captured_at": "2026-12-26T15:24:28.129162+00:00",
+      "details": {
+        "backend": "NEGK in-process analytic construction + validated topology kernel",
+        "component_count": 1,
+        "kernel_identity": "NEGK 0.1.0 commit=26b7b97cb120e68e0b0149b2f8670023274780eb tree=2208281ec9cd3797404f8155f2a232530626137b state=DIRTY",
+        "status": "NEGK_SOLID_CONSTRUCTION_VALID / DESIGN_REVIEW_REQUIRED"
+      },
+      "event": "negk_part_workspace_updated",
+      "event_sha256": "cfdf37b744afab0ea8905aa1fb1f43393ab3dba69bc9252214daf14cd4086649",
+      "index": 5,
+      "previous_sha256": "63e48b1346ea1ae78638c4ec33b77d41b24d719d3ad93f6fba0bc31881902893"
+    },
+    {
+      "captured_at": "2026-12-26T15:25:27.990844+00:00",
+      "details": {
+        "body_count": 0,
+        "entity_count": 1,
+        "feature_count": 0,
+        "format_version": 4,
+        "path": "C:\\Lessons\\Getting Started\\Practice Disc.vforge",
+        "sketch_count": 1
+      },
+      "event": "document_saved",
+      "event_sha256": "771ad65e4849152e3b4156fe644cc79b9d73bb1cc1a5f2dfb0e9cfdd5ae94042",
+      "index": 6,
+      "previous_sha256": "cfdf37b744afab0ea8905aa1fb1f43393ab3dba69bc9252214daf14cd4086649"
+    }
+  ],
+  "audit_verification": {
+    "event_count": 7,
+    "head_sha256": "771ad65e4849152e3b4156fe644cc79b9d73bb1cc1a5f2dfb0e9cfdd5ae94042",
+    "issues": [],
+    "status": "AUDIT_VALID"
+  },
+  "document_id": "481276392ada43a6b5f701cc5a700d14",
+  "format": "vectorforge_nativecad",
+  "format_version": 4,
+  "saved_at": "2026-12-26T15:25:27.990922+00:00",
+  "snapshot": {
+    "bodies": [],
+    "components": [],
+    "drawing_sheets": [],
+    "entities": [
+      {
+        "center": [
+          0.0,
+          0.0
+        ],
+        "id": "4357cd86edd74d76b8731c69275a65e5",
+        "kind": "circle",
+        "label": "",
+        "layer": "MODEL",
+        "metadata": {},
+        "radius": 20.0
+      }
+    ],
+    "features": [],
+    "layers": {
+      "DIMENSIONS": {
+        "color": "#F4F8FA",
+        "locked": false,
+        "name": "DIMENSIONS",
+        "visible": true
+      },
+      "MODEL": {
+        "color": "#C89254",
+        "locked": false,
+        "name": "MODEL",
+        "visible": true
+      },
+      "REFERENCE": {
+        "color": "#8D7765",
+        "locked": false,
+        "name": "REFERENCE",
+        "visible": true
+      }
+    },
+    "mates": [],
+    "metadata": {
+      "last_applied_workspace": "part_model",
+      "negk_part_workspace": {
+        "aircraft_parameters": null,
+        "backend": "NEGK in-process analytic construction + validated topology kernel",
+        "component_count": 1,
+        "components": [
+          {
+            "center_mm": [
+              0.0,
+              0.0,
+              4.0
+            ],
+            "collision_role": "",
+            "control_surface_clearance": null,
+            "direct_history": [],
+            "display_color": "#20AFC4",
+            "display_finish": "Custom display color",
+            "display_rotation_x_deg": 0.0,
+            "engineering_role": "",
+            "geometry_parameters_sha256": "13550aca71c79c55586e5e9b84c1ea579e257ff8b967a99031d8cb4545b33775",
+            "group": "Extruded Bodies",
+            "kernel_validation": "VALID",
+            "mass_eligible": true,
+            "material_display": "Not assigned",
+            "motion_axis_origin_mm": [],
+            "motion_axis_xyz": [],
+            "motion_joint_count": 0,
+            "motion_role": "rigid",
+            "motion_sense": 1,
+            "name": "Circle Extrusion",
+            "negk_model_hash": "aa0850af10e34171",
+            "primitive": {
+              "axis_xyz": [
+                0.0,
+                0.0,
+                1.0
+              ],
+              "height_mm": 8.0,
+              "kind": "cylinder",
+              "radius_mm": 20.0
+            },
+            "size_mm": [
+              40.0,
+              40.0,
+              8.0
+            ],
+            "source_authority": "Concept geometry",
+            "stable_id": "PART_MODEL-0001",
+            "topology_class": "ClosedManifoldCandidate",
+            "transform_mm": [
+              0.0,
+              0.0,
+              0.0
+            ]
+          }
+        ],
+        "design_authority": null,
+        "engineering_checks": {
+          "independent_design_review": "NOT_RUN",
+          "manufacturing": "NOT_REVIEWED",
+          "profile_domain": "single simple XY polygon without holes; self-intersecting loops rejected; one-sided +Z extrusion"
+        },
+        "joint": null,
+        "kernel_identity": "NEGK 0.1.0 commit=26b7b97cb120e68e0b0149b2f8670023274780eb tree=2208281ec9cd3797404f8155f2a232530626137b state=DIRTY",
+        "model_id": null,
+        "presentation": {
+          "exploded": false,
+          "hidden_components": []
+        },
+        "project_revision": null,
+        "schema": "zentreks_negk_part_workspace_v1",
+        "source_reference": null,
+        "status": "NEGK_SOLID_CONSTRUCTION_VALID / DESIGN_REVIEW_REQUIRED",
+        "workspace_mode": "part_model"
+      }
+    },
+    "named_views": [],
+    "parameters": [],
+    "sketches": [
+      {
+        "constraints": [
+          {
+            "entity_ids": [
+              "4357cd86edd74d76b8731c69275a65e5"
+            ],
+            "id": "18eb4109800640dd84e3d30e071e61f2",
+            "kind": "radius",
+            "label": "",
+            "status": "SOLVED",
+            "value": 20.0
+          }
+        ],
+        "dimensions": [
+          {
+            "driven": true,
+            "entity_id": "4357cd86edd74d76b8731c69275a65e5",
+            "id": "a9ce369daf714b5489b10d21da9f5eef",
+            "kind": "radius",
+            "label": "",
+            "value": 20.0
+          },
+          {
+            "driven": true,
+            "entity_id": "4357cd86edd74d76b8731c69275a65e5",
+            "id": "2e302f59dd61453097252e9b4f679749",
+            "kind": "diameter",
+            "label": "",
+            "value": 40.0
+          }
+        ],
+        "entity_ids": [
+          "4357cd86edd74d76b8731c69275a65e5"
+        ],
+        "id": "fe55595db2a54995b50b151217244d93",
+        "name": "Circle 1",
+        "parameters": []
+      }
+    ],
+    "title": "Untitled ZENTREKS Design",
+    "tool_records": [],
+    "units": "mm",
+    "workspace": {
+      "body_envelopes_visible": true,
+      "grid_visible": true,
+      "origin_marker_visible": true,
+      "precision_halo_visible": true,
+      "presentation_mode": "precision",
+      "reference_axes_visible": false,
+      "snap_enabled": true,
+      "snap_increment_mm": 1.0
+    }
+  }
+}
