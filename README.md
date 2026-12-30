@@ -6,6 +6,14 @@
 
 No executable, customer model, internal kernel source, activation credentials or unreleased product files are included here. Inspect the files before installing; a payment card is not required for the trial. Internet access is required for trial activation and revalidation.
 
+## Native ZENTREKS projects and measured results
+
+[Open the 30 December validation report](validation/2026-12-30/README.md) for native files, a desktop screenshot, reference dimensions, raw timings and reproduction steps.
+
+[Thin Wall Sleeve](native/Thin-Wall-Sleeve.vforge) · [Fork Plate](native/Fork-Plate.vforge) · [Stepped Hub](native/Stepped-Hub.vforge) · [Roller Study](native/Roller-Study.vforge)
+
+Development build 1613 rebuilt 21 native bodies across four projects and preserved their measured properties after reopening. The three independent STEP fixtures passed checksum verification but failed solid import. The report records both outcomes.
+
 ## Evaluation inputs
 
 | File | What to inspect |

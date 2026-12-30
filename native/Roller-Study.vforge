@@ -1,0 +1,557 @@
+{
+  "audit": [
+    {
+      "captured_at": "2026-12-30T19:54:09.501137+00:00",
+      "details": {
+        "format_version": 4,
+        "title": "Untitled ZENTREKS Design",
+        "units": "mm"
+      },
+      "event": "document_created",
+      "event_sha256": "ebca5f30be54ae65def84e2eaeddfa8bc14d11fd117367245f5c3645a1b19b00",
+      "index": 0,
+      "previous_sha256": "GENESIS"
+    },
+    {
+      "captured_at": "2026-12-30T19:54:09.501652+00:00",
+      "details": {
+        "body_count": 0,
+        "entity_count": 0,
+        "feature_count": 0,
+        "format_version": 4,
+        "sketch_count": 0
+      },
+      "event": "document_saved",
+      "event_sha256": "7b8011c8177f34b9a2307b40b8bb709d30622846b69d3018aedbe46250b6116e",
+      "index": 1,
+      "previous_sha256": "ebca5f30be54ae65def84e2eaeddfa8bc14d11fd117367245f5c3645a1b19b00"
+    }
+  ],
+  "audit_verification": {
+    "event_count": 2,
+    "head_sha256": "7b8011c8177f34b9a2307b40b8bb709d30622846b69d3018aedbe46250b6116e",
+    "issues": [],
+    "status": "AUDIT_VALID"
+  },
+  "document_id": "b951cb93a8144e57b4ec6c1f39e80983",
+  "format": "vectorforge_nativecad",
+  "format_version": 4,
+  "saved_at": "2026-12-30T19:54:09.501713+00:00",
+  "snapshot": {
+    "bodies": [],
+    "components": [],
+    "drawing_sheets": [],
+    "entities": [],
+    "features": [],
+    "layers": {
+      "DIMENSIONS": {
+        "color": "#F4F8FA",
+        "locked": false,
+        "name": "DIMENSIONS",
+        "visible": true
+      },
+      "MODEL": {
+        "color": "#C89254",
+        "locked": false,
+        "name": "MODEL",
+        "visible": true
+      },
+      "REFERENCE": {
+        "color": "#8D7765",
+        "locked": false,
+        "name": "REFERENCE",
+        "visible": true
+      }
+    },
+    "mates": [],
+    "metadata": {
+      "negk_part_workspace": {
+        "component_count": 18,
+        "components": [
+          {
+            "center_mm": [
+              0,
+              0,
+              8.0
+            ],
+            "display_color": "#344D61",
+            "group": "Rings",
+            "name": "Outer race",
+            "primitive": {
+              "axis_xyz": [
+                0,
+                0,
+                1
+              ],
+              "depth_mm": 16,
+              "inner_radius_mm": 34,
+              "kind": "annular_extrusion",
+              "origin_xyz_mm": [
+                0,
+                0,
+                0
+              ],
+              "outer_radius_mm": 40,
+              "preserve_winding": true
+            },
+            "size_mm": [
+              80,
+              80,
+              16
+            ]
+          },
+          {
+            "center_mm": [
+              0,
+              0,
+              8.0
+            ],
+            "display_color": "#ADBFCF",
+            "group": "Rings",
+            "name": "Inner race",
+            "primitive": {
+              "axis_xyz": [
+                0,
+                0,
+                1
+              ],
+              "depth_mm": 16,
+              "inner_radius_mm": 17,
+              "kind": "annular_extrusion",
+              "origin_xyz_mm": [
+                0,
+                0,
+                0
+              ],
+              "outer_radius_mm": 24,
+              "preserve_winding": true
+            },
+            "size_mm": [
+              48,
+              48,
+              16
+            ]
+          },
+          {
+            "center_mm": [
+              29.0,
+              0.0,
+              8
+            ],
+            "display_color": "#80BA64",
+            "group": "Rollers",
+            "name": "Roller 01",
+            "primitive": {
+              "axis_xyz": [
+                0,
+                0,
+                1
+              ],
+              "height_mm": 14,
+              "kind": "cylinder",
+              "radius_mm": 4.8
+            },
+            "size_mm": [
+              9.6,
+              9.6,
+              14
+            ]
+          },
+          {
+            "center_mm": [
+              26.792506442827314,
+              11.097819538587604,
+              8
+            ],
+            "display_color": "#80BA64",
+            "group": "Rollers",
+            "name": "Roller 02",
+            "primitive": {
+              "axis_xyz": [
+                0,
+                0,
+                1
+              ],
+              "height_mm": 14,
+              "kind": "cylinder",
+              "radius_mm": 4.8
+            },
+            "size_mm": [
+              9.6,
+              9.6,
+              14
+            ]
+          },
+          {
+            "center_mm": [
+              20.50609665440988,
+              20.50609665440988,
+              8
+            ],
+            "display_color": "#80BA64",
+            "group": "Rollers",
+            "name": "Roller 03",
+            "primitive": {
+              "axis_xyz": [
+                0,
+                0,
+                1
+              ],
+              "height_mm": 14,
+              "kind": "cylinder",
+              "radius_mm": 4.8
+            },
+            "size_mm": [
+              9.6,
+              9.6,
+              14
+            ]
+          },
+          {
+            "center_mm": [
+              11.097819538587606,
+              26.792506442827314,
+              8
+            ],
+            "display_color": "#80BA64",
+            "group": "Rollers",
+            "name": "Roller 04",
+            "primitive": {
+              "axis_xyz": [
+                0,
+                0,
+                1
+              ],
+              "height_mm": 14,
+              "kind": "cylinder",
+              "radius_mm": 4.8
+            },
+            "size_mm": [
+              9.6,
+              9.6,
+              14
+            ]
+          },
+          {
+            "center_mm": [
+              1.7757378587636622e-15,
+              29.0,
+              8
+            ],
+            "display_color": "#80BA64",
+            "group": "Rollers",
+            "name": "Roller 05",
+            "primitive": {
+              "axis_xyz": [
+                0,
+                0,
+                1
+              ],
+              "height_mm": 14,
+              "kind": "cylinder",
+              "radius_mm": 4.8
+            },
+            "size_mm": [
+              9.6,
+              9.6,
+              14
+            ]
+          },
+          {
+            "center_mm": [
+              -11.097819538587602,
+              26.792506442827314,
+              8
+            ],
+            "display_color": "#80BA64",
+            "group": "Rollers",
+            "name": "Roller 06",
+            "primitive": {
+              "axis_xyz": [
+                0,
+                0,
+                1
+              ],
+              "height_mm": 14,
+              "kind": "cylinder",
+              "radius_mm": 4.8
+            },
+            "size_mm": [
+              9.6,
+              9.6,
+              14
+            ]
+          },
+          {
+            "center_mm": [
+              -20.506096654409877,
+              20.50609665440988,
+              8
+            ],
+            "display_color": "#80BA64",
+            "group": "Rollers",
+            "name": "Roller 07",
+            "primitive": {
+              "axis_xyz": [
+                0,
+                0,
+                1
+              ],
+              "height_mm": 14,
+              "kind": "cylinder",
+              "radius_mm": 4.8
+            },
+            "size_mm": [
+              9.6,
+              9.6,
+              14
+            ]
+          },
+          {
+            "center_mm": [
+              -26.792506442827314,
+              11.097819538587608,
+              8
+            ],
+            "display_color": "#80BA64",
+            "group": "Rollers",
+            "name": "Roller 08",
+            "primitive": {
+              "axis_xyz": [
+                0,
+                0,
+                1
+              ],
+              "height_mm": 14,
+              "kind": "cylinder",
+              "radius_mm": 4.8
+            },
+            "size_mm": [
+              9.6,
+              9.6,
+              14
+            ]
+          },
+          {
+            "center_mm": [
+              -29.0,
+              3.5514757175273244e-15,
+              8
+            ],
+            "display_color": "#80BA64",
+            "group": "Rollers",
+            "name": "Roller 09",
+            "primitive": {
+              "axis_xyz": [
+                0,
+                0,
+                1
+              ],
+              "height_mm": 14,
+              "kind": "cylinder",
+              "radius_mm": 4.8
+            },
+            "size_mm": [
+              9.6,
+              9.6,
+              14
+            ]
+          },
+          {
+            "center_mm": [
+              -26.792506442827317,
+              -11.0978195385876,
+              8
+            ],
+            "display_color": "#80BA64",
+            "group": "Rollers",
+            "name": "Roller 10",
+            "primitive": {
+              "axis_xyz": [
+                0,
+                0,
+                1
+              ],
+              "height_mm": 14,
+              "kind": "cylinder",
+              "radius_mm": 4.8
+            },
+            "size_mm": [
+              9.6,
+              9.6,
+              14
+            ]
+          },
+          {
+            "center_mm": [
+              -20.506096654409884,
+              -20.506096654409877,
+              8
+            ],
+            "display_color": "#80BA64",
+            "group": "Rollers",
+            "name": "Roller 11",
+            "primitive": {
+              "axis_xyz": [
+                0,
+                0,
+                1
+              ],
+              "height_mm": 14,
+              "kind": "cylinder",
+              "radius_mm": 4.8
+            },
+            "size_mm": [
+              9.6,
+              9.6,
+              14
+            ]
+          },
+          {
+            "center_mm": [
+              -11.09781953858762,
+              -26.79250644282731,
+              8
+            ],
+            "display_color": "#80BA64",
+            "group": "Rollers",
+            "name": "Roller 12",
+            "primitive": {
+              "axis_xyz": [
+                0,
+                0,
+                1
+              ],
+              "height_mm": 14,
+              "kind": "cylinder",
+              "radius_mm": 4.8
+            },
+            "size_mm": [
+              9.6,
+              9.6,
+              14
+            ]
+          },
+          {
+            "center_mm": [
+              -5.327213576290986e-15,
+              -29.0,
+              8
+            ],
+            "display_color": "#80BA64",
+            "group": "Rollers",
+            "name": "Roller 13",
+            "primitive": {
+              "axis_xyz": [
+                0,
+                0,
+                1
+              ],
+              "height_mm": 14,
+              "kind": "cylinder",
+              "radius_mm": 4.8
+            },
+            "size_mm": [
+              9.6,
+              9.6,
+              14
+            ]
+          },
+          {
+            "center_mm": [
+              11.09781953858761,
+              -26.792506442827314,
+              8
+            ],
+            "display_color": "#80BA64",
+            "group": "Rollers",
+            "name": "Roller 14",
+            "primitive": {
+              "axis_xyz": [
+                0,
+                0,
+                1
+              ],
+              "height_mm": 14,
+              "kind": "cylinder",
+              "radius_mm": 4.8
+            },
+            "size_mm": [
+              9.6,
+              9.6,
+              14
+            ]
+          },
+          {
+            "center_mm": [
+              20.506096654409873,
+              -20.506096654409884,
+              8
+            ],
+            "display_color": "#80BA64",
+            "group": "Rollers",
+            "name": "Roller 15",
+            "primitive": {
+              "axis_xyz": [
+                0,
+                0,
+                1
+              ],
+              "height_mm": 14,
+              "kind": "cylinder",
+              "radius_mm": 4.8
+            },
+            "size_mm": [
+              9.6,
+              9.6,
+              14
+            ]
+          },
+          {
+            "center_mm": [
+              26.79250644282731,
+              -11.097819538587622,
+              8
+            ],
+            "display_color": "#80BA64",
+            "group": "Rollers",
+            "name": "Roller 16",
+            "primitive": {
+              "axis_xyz": [
+                0,
+                0,
+                1
+              ],
+              "height_mm": 14,
+              "kind": "cylinder",
+              "radius_mm": 4.8
+            },
+            "size_mm": [
+              9.6,
+              9.6,
+              14
+            ]
+          }
+        ],
+        "schema": "zentreks_negk_part_workspace_v1",
+        "workspace_mode": "part_model"
+      }
+    },
+    "named_views": [],
+    "parameters": [],
+    "sketches": [],
+    "title": "Roller Study",
+    "tool_records": [],
+    "units": "mm",
+    "workspace": {
+      "body_envelopes_visible": true,
+      "grid_visible": true,
+      "origin_marker_visible": true,
+      "precision_halo_visible": true,
+      "presentation_mode": "precision",
+      "reference_axes_visible": false,
+      "snap_enabled": true,
+      "snap_increment_mm": 1.0
+    }
+  }
+}

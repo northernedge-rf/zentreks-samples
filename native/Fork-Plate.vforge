@@ -1,0 +1,155 @@
+{
+  "audit": [
+    {
+      "captured_at": "2026-12-30T19:54:02.897863+00:00",
+      "details": {
+        "format_version": 4,
+        "title": "Untitled ZENTREKS Design",
+        "units": "mm"
+      },
+      "event": "document_created",
+      "event_sha256": "3dfb726b813e45f156f5fdab0ce8358f108cfa838c84aa80d30f7c9fc0956b4d",
+      "index": 0,
+      "previous_sha256": "GENESIS"
+    },
+    {
+      "captured_at": "2026-12-30T19:54:02.898326+00:00",
+      "details": {
+        "body_count": 0,
+        "entity_count": 0,
+        "feature_count": 0,
+        "format_version": 4,
+        "sketch_count": 0
+      },
+      "event": "document_saved",
+      "event_sha256": "ef15aac034ba8a290de5e32e58b0da7ae8342c114fdd1b6e3365945649f52a0a",
+      "index": 1,
+      "previous_sha256": "3dfb726b813e45f156f5fdab0ce8358f108cfa838c84aa80d30f7c9fc0956b4d"
+    }
+  ],
+  "audit_verification": {
+    "event_count": 2,
+    "head_sha256": "ef15aac034ba8a290de5e32e58b0da7ae8342c114fdd1b6e3365945649f52a0a",
+    "issues": [],
+    "status": "AUDIT_VALID"
+  },
+  "document_id": "400984dfe47f465aacf19698b81c1b54",
+  "format": "vectorforge_nativecad",
+  "format_version": 4,
+  "saved_at": "2026-12-30T19:54:02.898359+00:00",
+  "snapshot": {
+    "bodies": [],
+    "components": [],
+    "drawing_sheets": [],
+    "entities": [],
+    "features": [],
+    "layers": {
+      "DIMENSIONS": {
+        "color": "#F4F8FA",
+        "locked": false,
+        "name": "DIMENSIONS",
+        "visible": true
+      },
+      "MODEL": {
+        "color": "#C89254",
+        "locked": false,
+        "name": "MODEL",
+        "visible": true
+      },
+      "REFERENCE": {
+        "color": "#8D7765",
+        "locked": false,
+        "name": "REFERENCE",
+        "visible": true
+      }
+    },
+    "mates": [],
+    "metadata": {
+      "negk_part_workspace": {
+        "component_count": 1,
+        "components": [
+          {
+            "center_mm": [
+              0,
+              0,
+              8
+            ],
+            "display_color": "#80BA64",
+            "group": "Extrusions",
+            "name": "Clipped fork",
+            "primitive": {
+              "base_z_mm": 0,
+              "depth_mm": 16,
+              "kind": "extruded_polygon",
+              "points_xy": [
+                [
+                  -40,
+                  -30
+                ],
+                [
+                  40,
+                  -30
+                ],
+                [
+                  40,
+                  25
+                ],
+                [
+                  35,
+                  30
+                ],
+                [
+                  20,
+                  30
+                ],
+                [
+                  20,
+                  -12
+                ],
+                [
+                  -20,
+                  -12
+                ],
+                [
+                  -20,
+                  30
+                ],
+                [
+                  -35,
+                  30
+                ],
+                [
+                  -40,
+                  25
+                ]
+              ]
+            },
+            "size_mm": [
+              80,
+              60,
+              16
+            ]
+          }
+        ],
+        "schema": "zentreks_negk_part_workspace_v1",
+        "workspace_mode": "part_model"
+      }
+    },
+    "named_views": [],
+    "parameters": [],
+    "sketches": [],
+    "title": "Fork Plate",
+    "tool_records": [],
+    "units": "mm",
+    "workspace": {
+      "body_envelopes_visible": true,
+      "grid_visible": true,
+      "origin_marker_visible": true,
+      "precision_halo_visible": true,
+      "presentation_mode": "precision",
+      "reference_axes_visible": false,
+      "snap_enabled": true,
+      "snap_increment_mm": 1.0
+    }
+  }
+}
