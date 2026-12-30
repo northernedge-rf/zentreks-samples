@@ -1,0 +1,125 @@
+{
+  "audit": [
+    {
+      "captured_at": "2026-12-30T19:53:58.115507+00:00",
+      "details": {
+        "format_version": 4,
+        "title": "Untitled ZENTREKS Design",
+        "units": "mm"
+      },
+      "event": "document_created",
+      "event_sha256": "0114b51109d35040dfb20d8888924883564d1a7878936209bd5d4b2806803fd4",
+      "index": 0,
+      "previous_sha256": "GENESIS"
+    },
+    {
+      "captured_at": "2026-12-30T19:53:58.115887+00:00",
+      "details": {
+        "body_count": 0,
+        "entity_count": 0,
+        "feature_count": 0,
+        "format_version": 4,
+        "sketch_count": 0
+      },
+      "event": "document_saved",
+      "event_sha256": "681137ba802ad0de8022d0540747e7cc95a17511c504487f93d908a2e17821db",
+      "index": 1,
+      "previous_sha256": "0114b51109d35040dfb20d8888924883564d1a7878936209bd5d4b2806803fd4"
+    }
+  ],
+  "audit_verification": {
+    "event_count": 2,
+    "head_sha256": "681137ba802ad0de8022d0540747e7cc95a17511c504487f93d908a2e17821db",
+    "issues": [],
+    "status": "AUDIT_VALID"
+  },
+  "document_id": "481722ae7d3c47b694fefa0b4a74b6f5",
+  "format": "vectorforge_nativecad",
+  "format_version": 4,
+  "saved_at": "2026-12-30T19:53:58.115924+00:00",
+  "snapshot": {
+    "bodies": [],
+    "components": [],
+    "drawing_sheets": [],
+    "entities": [],
+    "features": [],
+    "layers": {
+      "DIMENSIONS": {
+        "color": "#F4F8FA",
+        "locked": false,
+        "name": "DIMENSIONS",
+        "visible": true
+      },
+      "MODEL": {
+        "color": "#C89254",
+        "locked": false,
+        "name": "MODEL",
+        "visible": true
+      },
+      "REFERENCE": {
+        "color": "#8D7765",
+        "locked": false,
+        "name": "REFERENCE",
+        "visible": true
+      }
+    },
+    "mates": [],
+    "metadata": {
+      "negk_part_workspace": {
+        "component_count": 1,
+        "components": [
+          {
+            "center_mm": [
+              0,
+              0,
+              20.0
+            ],
+            "display_color": "#ADBFCF",
+            "group": "Rings",
+            "name": "Sleeve",
+            "primitive": {
+              "axis_xyz": [
+                0,
+                0,
+                1
+              ],
+              "depth_mm": 40,
+              "inner_radius_mm": 29.8,
+              "kind": "annular_extrusion",
+              "origin_xyz_mm": [
+                0,
+                0,
+                0
+              ],
+              "outer_radius_mm": 30,
+              "preserve_winding": true
+            },
+            "size_mm": [
+              60,
+              60,
+              40
+            ]
+          }
+        ],
+        "schema": "zentreks_negk_part_workspace_v1",
+        "workspace_mode": "part_model"
+      }
+    },
+    "named_views": [],
+    "parameters": [],
+    "sketches": [],
+    "title": "Thin Wall Sleeve",
+    "tool_records": [],
+    "units": "mm",
+    "workspace": {
+      "body_envelopes_visible": true,
+      "grid_visible": true,
+      "origin_marker_visible": true,
+      "precision_halo_visible": true,
+      "presentation_mode": "precision",
+      "reference_axes_visible": false,
+      "snap_enabled": true,
+      "snap_increment_mm": 1.0
+    }
+  }
+}

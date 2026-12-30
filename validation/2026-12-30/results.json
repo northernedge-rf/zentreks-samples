@@ -1,0 +1,117 @@
+{
+  "test_date": "2026-12-30",
+  "baseline": "f699c092cdba7e5361a2a1ebf199aa76890ca308",
+  "product": "ZENTREKS development 1613 / NEGK",
+  "platform": "Windows 11 Home build 26300, i7-9750H, GTX 1660 Ti, 16 GB installed RAM",
+  "scope": "Private development runtime, local scripted QA, no installer or production entitlement test",
+  "tolerances": {
+    "relative": 1e-09,
+    "absolute": 1e-08
+  },
+  "native_projects": [
+    {
+      "filename": "Thin-Wall-Sleeve.vforge",
+      "bodies": 1,
+      "sha256": "1bf845baf1bd56a2c73f6f262a2ac0b890c37e61c1b395e974de42e876d8baa4",
+      "measured_volume_mm3": 1502.9379254773517,
+      "reference_volume_mm3": 1502.937925477357,
+      "measured_surface_mm2": 15104.526151047436,
+      "reference_surface_mm2": 15104.526151047437,
+      "verdict": "VALID",
+      "after_apply_and_reopen": {
+        "bodies": 1,
+        "measured_volume_mm3": 1502.9379254773517,
+        "measured_surface_mm2": 15104.526151047436,
+        "verdict": "VALID"
+      }
+    },
+    {
+      "filename": "Fork-Plate.vforge",
+      "bodies": 1,
+      "sha256": "33e763a282d0586876305c286ecd2720f5719695a58bf958637e8073972e3a73",
+      "measured_volume_mm3": 49520.0,
+      "reference_volume_mm3": 49520,
+      "measured_surface_mm2": 11920.274169979695,
+      "reference_surface_mm2": 11920.274169979695,
+      "verdict": "VALID",
+      "after_apply_and_reopen": {
+        "bodies": 1,
+        "measured_volume_mm3": 49520.0,
+        "measured_surface_mm2": 11920.274169979695,
+        "verdict": "VALID"
+      }
+    },
+    {
+      "filename": "Stepped-Hub.vforge",
+      "bodies": 1,
+      "sha256": "bdb1d6f3290facf8252e2de4a6cfb26d62a8409c659b19176080768d6c03d651",
+      "measured_volume_mm3": 46369.90756698535,
+      "reference_volume_mm3": 46369.90756698535,
+      "measured_surface_mm2": 14099.467829310992,
+      "reference_surface_mm2": 14099.467829310992,
+      "verdict": "VALID",
+      "after_apply_and_reopen": {
+        "bodies": 1,
+        "measured_volume_mm3": 46369.90756698535,
+        "measured_surface_mm2": 14099.467829310992,
+        "verdict": "VALID"
+      }
+    },
+    {
+      "filename": "Roller-Study.vforge",
+      "bodies": 18,
+      "sha256": "7b875c77a438dc7a4ec560823e7c785cf7c54f13fc1383cea04eaa1a916ca679",
+      "measured_volume_mm3": 52957.701697857,
+      "reference_volume_mm3": 52957.701697856995,
+      "measured_surface_mm2": 25225.98369867689,
+      "reference_surface_mm2": 25225.98369867689,
+      "verdict": "VALID",
+      "after_apply_and_reopen": {
+        "bodies": 18,
+        "measured_volume_mm3": 52957.701697857,
+        "measured_surface_mm2": 25225.98369867689,
+        "verdict": "VALID"
+      }
+    }
+  ],
+  "existing_sketch": {
+    "filename": "Practice Disc.vforge",
+    "sha256": "e9d341ddaeeae70f837197f0d933112e2a7023d50e7991a677cc565a7bd03028",
+    "circle_radius_mm": 20,
+    "sketches": 1,
+    "bodies": 0,
+    "save_reload_entity_equality": true
+  },
+  "step_import": [
+    {
+      "filename": "thin-wall-sleeve.step",
+      "sha256": "c0e4f2e7452748529b999c6ecf5f67e52d5c1945e797b8affe9e00f3a2281a3f",
+      "result": "rejected",
+      "message": "STEP topology not supported or inconsistent",
+      "face_bound_count": 6,
+      "face_outer_bound_count": 0,
+      "accepted_solids": 0,
+      "attempts": 1
+    },
+    {
+      "filename": "tangent-fillet-block.step",
+      "sha256": "d614f23791a4cd92988df1b97814e83a14e0fa3d12487e07e68ce342be38b638",
+      "result": "rejected",
+      "message": "STEP topology not supported or inconsistent",
+      "face_bound_count": 10,
+      "face_outer_bound_count": 0,
+      "accepted_solids": 0,
+      "attempts": 1
+    },
+    {
+      "filename": "boolean-perforated-plate.step",
+      "sha256": "c82d9ac7c7070c864b1df864a6035317a866e876796af7a5d7729ac158e6105d",
+      "result": "rejected",
+      "message": "STEP topology not supported or inconsistent",
+      "face_bound_count": 70,
+      "face_outer_bound_count": 0,
+      "accepted_solids": 0,
+      "attempts": 1
+    }
+  ]
+}

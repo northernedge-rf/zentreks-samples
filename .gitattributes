@@ -1,0 +1,8 @@
+# Preserve test inputs and evidence bytes across Windows and Unix checkouts.
+*.step -text
+*.stp -text
+*.vforge -text
+.gitattributes text eol=lf
+README.md text eol=lf
+validation/** text eol=lf
+validation/**/*.png -text
